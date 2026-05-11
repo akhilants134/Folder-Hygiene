@@ -22,7 +22,7 @@
     "autoprefixer": "^10.4.19",
     "postcss": "^8.4.38",
     "tailwindcss": "^3.4.1",
-    "vite": "^8.0.12"
+    "vite": "^5.4.21"
   },
   "description": "Welcome to **ShopFlat**, a fully functional e-commerce application that has grown a bit... faster than its architecture could keep up with.",
   "main": "postcss.config.js",
